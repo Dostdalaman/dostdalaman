@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dostdalaman.com/sitemap.xml
